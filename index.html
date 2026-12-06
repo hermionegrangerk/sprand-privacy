@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How the SPRAND Android app handles clinician, consultation, account, and purchase data.">
+  <title>SPRAND Privacy Policy</title>
+  <style>
+    :root { color-scheme: light; font: 1rem/1.65 system-ui, sans-serif; color: #162631; background: #f5f8fa; }
+    body { margin: 0; }
+    main { box-sizing: border-box; max-width: 52rem; margin: 0 auto; padding: clamp(1.25rem, 4vw, 3.5rem); background: white; min-height: 100vh; }
+    h1, h2 { line-height: 1.23; color: #123849; }
+    h1 { font-size: clamp(2rem, 6vw, 3rem); margin: .1rem 0 .55rem; }
+    h2 { font-size: 1.35rem; margin: 2rem 0 .6rem; }
+    p, ul { margin: 0 0 1rem; }
+    li { margin-bottom: .5rem; }
+    a { color: #005a78; overflow-wrap: anywhere; }
+    a:focus-visible { outline: 3px solid #156d86; outline-offset: 3px; }
+    .date { color: #4e606b; }
+    footer { border-top: 1px solid #c9d9df; margin-top: 2rem; padding-top: 1.2rem; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>SPRAND Privacy Policy</h1>
+    <p class="date">Effective December 6, 2026</p>
+    <p>This policy describes the SPRAND Android app (<code>com.kareemfarouk.saharmd</code>), a documentation tool for adult healthcare professionals. Some features depend on your account and service availability. Use fictional information when participating in a synthetic test.</p>
+  </header>
+
+  <section>
+    <h2>Information the app handles</h2>
+    <ul>
+      <li><strong>Account and professional profile.</strong> We use your sign-in email and account ID, name, mobile number, professional title and registration information, specialty, workplace or organization, jurisdiction, and language preferences. We use these to sign you in, manage account and clinic access, maintain your profile, and tailor documentation settings.</li>
+      <li><strong>Recordings and documentation.</strong> The microphone records only after you start a recording and grant Android microphone permission. Consultation audio, transcript text, and notes may contain personal and health information that you enter or record. When available and used, cloud transcription or Live Co-Pilot sends recorded audio or a live audio stream for processing. Draft generation sends transcript and documentation settings, including details derived from the transcript, for processing. We store notes on the service when you save them to your account.</li>
+      <li><strong>Purchases and entitlements.</strong> If you buy or restore access through Google Play, we use purchase tokens, product or order information, and entitlement status to verify and manage access. Google Play handles the payment details.</li>
+      <li><strong>Technical and security information.</strong> Our services use connection and device or app metadata, account-linked usage and allowance records, and request and audit events to authenticate access, prevent abuse, troubleshoot, and operate the service. Application diagnostics use event names, request identifiers, counts, and failure categories. Firebase Authentication also receives technical information such as IP address, app identification, and SDK metadata.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Who processes the information</h2>
+    <ul>
+      <li>Google Firebase operates account authentication and database services. Render hosts the SPRAND backend and processes requests to it.</li>
+      <li>When cloud AI features are enabled and used, OpenAI processes audio, transcripts, and prompts or derived consultation information to provide transcription, preliminary assessments, and documentation drafts. The live service uses a pseudonymous safety identifier. The information sent for processing may still identify a person if the audio or text contains identifiable details.</li>
+      <li>Google Play processes purchases and provides purchase verification information to SPRAND. Authorized administrators and clinic leaders can see limited account or clinic membership information needed to administer access. Saved note content is scoped to its owning account.</li>
+      <li>If you choose to export or share a PDF, SPRAND creates it on your device and passes it to the destination you select. Opening an external guideline or subscription link takes you to that provider. The destination's handling practices apply to information you give it.</li>
+    </ul>
+    <p>SPRAND uses consultation information to provide and protect its documentation features. The reviewed Android app does not include an advertising or dedicated analytics SDK.</p>
+  </section>
+
+  <section>
+    <h2>Security and storage</h2>
+    <p>App-to-service data transfers use HTTPS or secure WebSockets. Unfinished consultation recordings and drafts are kept in app-private storage and encrypted with keys managed by Android Keystore. The backend checks account access and encrypts the clinical content of saved notes. Some associated account, operational, and audit metadata is stored separately from the encrypted note content.</p>
+  </section>
+
+  <section>
+    <h2>Retention and deletion</h2>
+    <ul>
+      <li><strong>On-device recordings and drafts.</strong> Unfinished recordings can remain on your device for recovery. You can discard a saved draft in the app. A completed workflow can clear its recovered draft and recording from app-managed storage. Files you export or share may remain wherever you saved or sent them.</li>
+      <li><strong>Cloud processing and saved notes.</strong> The backend attempts to remove temporary files used for batch processing at the end of the request. The app allows you to delete your own saved notes from active service storage. Associated audit entries may remain. Service-provider retention and backup practices can differ from the app's active storage.</li>
+      <li><strong>Account, purchase, and security records.</strong> We retain these records to maintain access, verify purchases, operate the service, and investigate security or abuse. The current app has no in-app process for requesting deletion of an entire account and its associated data.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <h2>Privacy contact</h2>
+    <p>For questions about this policy or how SPRAND handles your information, use the public support email listed for SPRAND on Google Play. Please keep patient information, recordings, and report contents out of your email.</p>
+    <p><a href="mailto:docredmagician@gmail.com">docredmagician@gmail.com</a></p>
+  </footer>
+</main>
+</body>
+</html>
